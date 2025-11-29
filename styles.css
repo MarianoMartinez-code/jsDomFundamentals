@@ -1,0 +1,128 @@
+/* Corporate style guidelines */
+
+:root {
+  /* Colors */
+  --corporate-primary-color: #0056b3; /* Darker blue, common for corporate */
+  --corporate-secondary-color: #6c757d; /* Muted grey for secondary elements */
+  --corporate-accent-color: #28a745; /* Green for success/call to action */
+  --corporate-text-color: #333333;
+  --corporate-background-color: #ffffff;
+  --corporate-light-gray: #f8f9fa;
+
+  /* Typography */
+  --corporate-font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+  --corporate-heading-font-family: 'Montserrat', sans-serif; /* A slightly more pronounced font for headings */
+  --corporate-base-font-size: 16px;
+
+  /* Spacing */
+  --corporate-spacing-xs: 4px;
+  --corporate-spacing-sm: 8px;
+  --corporate-spacing-md: 16px;
+  --corporate-spacing-lg: 24px;
+  --corporate-spacing-xl: 32px;
+
+  /* Borders & Shadows */
+  --corporate-border-radius: 4px;
+  --corporate-box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+body {
+  font-family: var(--corporate-font-family);
+  font-size: var(--corporate-base-font-size);
+  line-height: 1.6;
+  color: var(--corporate-text-color);
+  background-color: var(--corporate-background-color);
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--corporate-heading-font-family);
+  color: var(--corporate-primary-color);
+  margin-top: var(--corporate-spacing-lg);
+  margin-bottom: var(--corporate-spacing-md);
+}
+
+h1 { font-size: 2.5em; }
+h2 { font-size: 2em; }
+h3 { font-size: 1.75em; }
+h4 { font-size: 1.5em; }
+h5 { font-size: 1.25em; }
+h6 { font-size: 1em; }
+
+p {
+  margin-bottom: var(--corporate-spacing-md);
+}
+
+a {
+  color: var(--corporate-primary-color);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+button, .button {
+  display: inline-block;
+  padding: var(--corporate-spacing-sm) var(--corporate-spacing-md);
+  font-size: var(--corporate-base-font-size);
+  font-family: var(--corporate-font-family);
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+  white-space: nowrap;
+  vertical-align: middle;
+  cursor: pointer;
+  border: 1px solid transparent;
+  border-radius: var(--corporate-border-radius);
+  transition: all 0.2s ease-in-out;
+}
+
+.button-primary {
+  color: #ffffff;
+  background-color: var(--corporate-primary-color);
+  border-color: var(--corporate-primary-color);
+}
+
+.button-primary:hover {
+  background-color: darken(var(--corporate-primary-color), 10%); /* Requires SASS/LESS or manual color */
+  border-color: darken(var(--corporate-primary-color), 10%);
+}
+
+.button-secondary {
+  color: #ffffff;
+  background-color: var(--corporate-secondary-color);
+  border-color: var(--corporate-secondary-color);
+}
+
+.button-secondary:hover {
+  background-color: darken(var(--corporate-secondary-color), 10%);
+  border-color: darken(var(--corporate-secondary-color), 10%);
+}
+
+/* Common utility classes */
+.container {
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0 var(--corporate-spacing-md);
+}
+
+.card {
+  background-color: var(--corporate-background-color);
+  border-radius: var(--corporate-border-radius);
+  box-shadow: var(--corporate-box-shadow);
+  padding: var(--corporate-spacing-lg);
+  margin-bottom: var(--corporate-spacing-lg);
+}
+
+/* Fallback for darken() if not using preprocessor */
+.button-primary:hover {
+  background-color: #004494; /* Example darker blue */
+  border-color: #004494;
+}
+.button-secondary:hover {
+  background-color: #5a6268; /* Example darker grey */
+  border-color: #5a6268;
+}
